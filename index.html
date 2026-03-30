@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘運勢占卜</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔮 神秘運勢占卜 🔮</h1>
+            <p>在迷茫的時刻，讓宇宙為你指引方向。<br>點擊下方按鈕，抽取你今日的專屬運勢！</p>
+        </header>
+
+        <main>
+            <div id="draw-section" class="active">
+                <button id="draw-btn" class="magic-btn">開始占卜 ✨</button>
+            </div>
+
+            <div id="loading-section" class="hidden">
+                <div class="crystal-ball">
+                    <div class="glow"></div>
+                </div>
+                <p class="loading-text">正在為你連結宇宙能量...</p>
+            </div>
+
+            <div id="result-section" class="hidden">
+                <h2 id="result-title">運氣標題</h2>
+                <div class="result-cards">
+                    <div class="card">
+                        <h3>💼 工作</h3>
+                        <p id="result-work">工作內容</p>
+                    </div>
+                    <div class="card">
+                        <h3>📚 學業</h3>
+                        <p id="result-study">學業內容</p>
+                    </div>
+                    <div class="card">
+                        <h3>❤️ 愛情</h3>
+                        <p id="result-love">愛情內容</p>
+                    </div>
+                    <div class="card">
+                        <h3>💰 金錢</h3>
+                        <p id="result-money">金錢內容</p>
+                    </div>
+                </div>
+                <div class="conclusion-box">
+                    <p id="result-conclusion">結語</p>
+                </div>
+                <button id="redraw-btn" class="magic-btn secondary">再占卜一次 🔄</button>
+            </div>
+        </main>
+        
+        <footer>
+            <p>&copy; 2026 神秘運勢占卜室</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
